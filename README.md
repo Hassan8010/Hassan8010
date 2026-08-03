@@ -31,13 +31,5 @@ MediaPipe gesture pipeline controlling a virtual 6-DOF arm in Webots over UDP
 
 ---
 
-## 📜 Certifications
-- MathWorks — System Composer Onramp (2026)
-- ADAS & Machine Learning — Techmaghi × IIT Delhi (2023)
-- Autodesk Fusion 360 — Hack Club ASIET (2023)
-- Python Programming — LCC Computer Education
-
----
-
 ## 📫 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](your-linkedin-url)
